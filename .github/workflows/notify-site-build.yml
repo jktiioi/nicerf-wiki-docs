@@ -1,0 +1,33 @@
+name: Notify site build
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'media/**'
+
+permissions:
+  contents: read
+
+jobs:
+  dispatch-site-rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger private site rebuild via repository_dispatch
+        env:
+          DISPATCH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+          TARGET_REPO: ${{ vars.SITE_REPO }}
+        run: |
+          if [ -z "$DISPATCH_TOKEN" ] || [ -z "$TARGET_REPO" ]; then
+            echo "Skipping site dispatch: configure SITE_DISPATCH_TOKEN secret and SITE_REPO variable when ready."
+            exit 0
+          fi
+          curl --fail --silent --show-error -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${TARGET_REPO}/dispatches" \
+            -d "{\"event_type\":\"public-docs-updated\",\"client_payload\":{\"sha\":\"${GITHUB_SHA}\",\"ref\":\"${GITHUB_REF}\"}}"
+          echo "Dispatched public-docs-updated for ${GITHUB_SHA}."

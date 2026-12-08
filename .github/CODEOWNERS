@@ -1,0 +1,9 @@
+# NiceRF 公开文档审核人配置（CODEOWNERS）
+# 开启 main 分支保护（Require review from Code Owners）后，
+# 任何 PR 必须获得对应目录审核人的 Approve 才能合并。
+# 追加审核人示例：/docs/zh/products/ @jktiioi @colleague-id
+
+* @jktiioi
+/docs/zh/ @jktiioi
+/media/ @jktiioi
+/.github/ @jktiioi
