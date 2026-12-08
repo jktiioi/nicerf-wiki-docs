@@ -9,7 +9,7 @@
 
 ## 如何参与修改
 
-- **内部编辑人员**：请登录知识库后台 `/wiki/admin/`（Sveltia CMS 富文本编辑器），无需手写 Markdown 或手动操作 Git，保存并提交审核后系统会自动创建 Pull Request。
+- **内部编辑人员**：请登录知识库后台 https://wiki-admin.nicerf.com/ （Sveltia CMS 富文本编辑器），无需手写 Markdown 或手动操作 Git，保存并提交审核后系统会自动创建 Pull Request。
 - **外部开发者与用户**：
   - 点击知识库任意公开文档页右侧的 **编辑此页 / Edit page** 直接在线修改并提交 Pull Request；
   - 或点击 **反馈问题 / Report issue** 报告参数勘误、断链或内容建议。
