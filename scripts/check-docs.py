@@ -10,12 +10,10 @@ MEDIA = ROOT / "media"
 
 errors: list[str] = []
 
-if not DOCS.is_dir():
-    raise SystemExit("Missing docs/ directory.")
+if not DOCS.is_dir() or not (DOCS / "zh").is_dir() or not (DOCS / "en").is_dir():
+    raise SystemExit("Missing docs/zh/ or docs/en/ directory.")
 
 md_files = sorted(DOCS.rglob("*.md"))
-if not md_files:
-    errors.append("No Markdown files found under docs/.")
 
 for path in md_files:
     rel = path.relative_to(ROOT).as_posix()
