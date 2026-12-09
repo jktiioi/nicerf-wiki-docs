@@ -1,10 +1,10 @@
 ---
-title: "测试1"
-description: "test00"
+title: "测试"
+description: "test"
 ---
 
 ```
-在此编写中文正文内容。
+在此编写中文正文内容。哈哈
 ```
 
 ## 威威额外
@@ -17,8 +17,4 @@ description: "test00"
 
 :::tip[提示]
 n你好呀在此填写提示说明…
-:::
-
-:::tip[提示]
-test2…
 :::
