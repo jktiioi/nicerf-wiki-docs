@@ -1,5 +1,5 @@
 ---
-title: "SV6500 / SV6500Pro 资料预览"
+title: "SV6500 系列"
 description: ""
 seoTitle: ""
 image: ""

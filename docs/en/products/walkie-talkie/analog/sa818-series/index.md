@@ -1,5 +1,5 @@
 ---
-title: "SA818Pro / SA818S / SA818S-CE (+1)"
+title: "SA818 Series"
 description: "English documentation is being prepared."
 ---
 

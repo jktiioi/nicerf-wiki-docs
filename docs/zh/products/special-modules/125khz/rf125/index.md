@@ -1,5 +1,5 @@
 ---
-title: "RF125 产品文档"
+title: "RF125"
 description: ""
 seoTitle: ""
 image: ""

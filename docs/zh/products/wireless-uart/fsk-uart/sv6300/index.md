@@ -1,5 +1,5 @@
 ---
-title: "SV6300 资料预览"
+title: "SV6300"
 description: ""
 seoTitle: ""
 image: ""

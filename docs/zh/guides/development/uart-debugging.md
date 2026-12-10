@@ -31,4 +31,4 @@ UART 控制器处理异步串行数据；接到设备外部时可能使用不同
 
 - [电脑或上位机连接异常](/wiki/zh/troubleshooting/by-symptom/pc-connection/)
 - [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
-- [SPI 与 UART 模块怎么选](/wiki/zh/selection/comparison/spi-vs-uart/)
+- [SPI、UART 与无线 SoC 怎么选](/wiki/zh/selection/comparison/spi-uart-vs-soc/)

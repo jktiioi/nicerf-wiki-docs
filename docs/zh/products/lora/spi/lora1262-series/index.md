@@ -1,5 +1,5 @@
 ---
-title: "LoRa1262-868 / 915 / LoRa1262F30 资料预览"
+title: "LoRa1262 系列"
 description: ""
 seoTitle: ""
 image: ""

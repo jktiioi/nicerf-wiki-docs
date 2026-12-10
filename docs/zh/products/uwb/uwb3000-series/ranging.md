@@ -1,5 +1,5 @@
 ---
-title: "UWB3000F00 开发板测距资料预览"
+title: "UWB3000F00 开发板测距"
 description: ""
 seoTitle: ""
 image: ""

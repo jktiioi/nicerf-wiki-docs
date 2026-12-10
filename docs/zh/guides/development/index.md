@@ -4,7 +4,7 @@ title: 通用开发
 
 跨产品的接口基础放在这里。连接和驱动任何模块前，仍需核对具体型号的接口、电平、时序及固件。
 
-- [SPI 与 UART 模块怎么选](/wiki/zh/selection/comparison/spi-vs-uart/)
+- [SPI、UART 与无线 SoC 怎么选](/wiki/zh/selection/comparison/spi-uart-vs-soc/)
 - [UART 调试](/wiki/zh/guides/development/uart-debugging/)
 - [STM32 SPI 通用开发](/wiki/zh/guides/development/spi-with-stm32/)
 - [Analog Devices：SPI 接口基础](https://www.analog.com/en/resources/analog-dialogue/articles/introduction-to-spi-interface.html)

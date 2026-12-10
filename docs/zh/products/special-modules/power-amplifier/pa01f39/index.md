@@ -1,5 +1,5 @@
 ---
-title: "PA01F39 产品文档"
+title: "PA01F39"
 description: ""
 seoTitle: ""
 image: ""

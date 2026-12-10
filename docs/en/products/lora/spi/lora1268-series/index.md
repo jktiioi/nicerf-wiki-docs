@@ -1,5 +1,5 @@
 ---
-title: "LoRa1268 / LoRa1268F30 / LoRa1268F30-Mini"
+title: "LoRa1268 Series"
 description: "English documentation is being prepared."
 ---
 

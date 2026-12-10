@@ -1,5 +1,5 @@
 ---
-title: "DMR828S 资料预览"
+title: "DMR828S"
 description: ""
 seoTitle: ""
 image: ""

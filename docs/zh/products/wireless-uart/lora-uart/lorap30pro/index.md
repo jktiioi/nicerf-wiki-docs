@@ -1,5 +1,5 @@
 ---
-title: "LoRaP30PRO 产品文档"
+title: "LoRaP30PRO"
 description: ""
 seoTitle: ""
 image: ""

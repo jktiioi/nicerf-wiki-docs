@@ -1,5 +1,5 @@
 ---
-title: "LoRaStar 系列资料预览"
+title: "LoRaStar 系列"
 description: ""
 seoTitle: ""
 image: ""

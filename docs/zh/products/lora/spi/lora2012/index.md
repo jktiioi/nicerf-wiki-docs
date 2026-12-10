@@ -1,5 +1,5 @@
 ---
-title: "LoRa2012 产品文档"
+title: "LoRa2012"
 description: ""
 seoTitle: ""
 image: ""

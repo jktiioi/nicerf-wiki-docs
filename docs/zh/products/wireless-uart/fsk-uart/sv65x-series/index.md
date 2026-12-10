@@ -1,5 +1,5 @@
 ---
-title: "SV650 / SV651 / SV652 / SV653 / SV654 资料预览"
+title: "SV65x 系列"
 description: ""
 seoTitle: ""
 image: ""

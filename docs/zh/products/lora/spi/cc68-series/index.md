@@ -1,5 +1,5 @@
 ---
-title: "LoRa-CC68 系列资料预览"
+title: "LoRa-CC68 系列"
 description: ""
 seoTitle: ""
 image: ""

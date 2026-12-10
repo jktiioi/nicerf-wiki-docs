@@ -1,6 +1,8 @@
 ---
-title: "Long-Range Wireless Solutions"
+title: "Long-Range Wireless Data Transmission"
 description: "English documentation is being prepared."
+seoTitle: ""
+image: ""
 ---
 
 :::note[English content is being prepared]

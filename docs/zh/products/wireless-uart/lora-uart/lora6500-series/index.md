@@ -1,5 +1,5 @@
 ---
-title: "LoRa6500II / LoRa6500Pro 资料预览"
+title: "LoRa6500 系列"
 description: ""
 seoTitle: ""
 image: ""

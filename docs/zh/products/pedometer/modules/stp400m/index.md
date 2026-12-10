@@ -1,5 +1,5 @@
 ---
-title: "STP400M 产品文档"
+title: "STP400M"
 description: ""
 seoTitle: ""
 image: ""

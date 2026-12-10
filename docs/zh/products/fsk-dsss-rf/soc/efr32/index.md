@@ -1,5 +1,5 @@
 ---
-title: "EFR32 资料预览"
+title: "EFR32"
 description: ""
 seoTitle: ""
 image: ""

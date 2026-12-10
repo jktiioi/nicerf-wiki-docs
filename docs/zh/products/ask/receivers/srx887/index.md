@@ -1,0 +1,29 @@
+---
+title: "SRX887"
+description: ""
+seoTitle: ""
+image: ""
+---
+
+- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
+- 计划路径：`products/ask/receivers/srx887/`。
+- 来源：[SRX887 产品页](https://www.nicerf.com/ask-modules/ask-receiver-module-srx887.html)及[规格书 V3.0](https://www.nicerf.com/pdf/srx887-micropower-superheterodyne-receiver-v3.0.pdf)。
+
+## 型号与频段范围
+
+规格书第 5 页列出 SRX887-315、SRX887-433。具体实物与订货频点需核对。
+
+| 项目 | SRX887 |
+| --- | --- |
+| 工作电压 | 3.0–5.5 V，典型 5 V |
+| 灵敏度摘录 | 表中列 −107 / −110 dBm，1 kbps；列序待核（规格书第 3–4 页） |
+| 输出 | DATA |
+
+## 引脚与控制说明
+
+规格书第 4 页列 3 VCC、4 CS、5 DATA、1 ANT；CS 低电平工作、高电平休眠（与 SRX882S 逻辑相反）。
+
+## 待工程核对
+
+- SRX887 第 4 页灵敏度行的典型值和最大值列序需核对。
+- 供电、CS 控制逻辑、信号电平、实际频段及与发射端互通均需实测核对。

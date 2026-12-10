@@ -1,5 +1,5 @@
 ---
-title: "DMR818S-U / DMR818S-5W 资料预览"
+title: "DMR818S 系列"
 description: ""
 seoTitle: ""
 image: ""

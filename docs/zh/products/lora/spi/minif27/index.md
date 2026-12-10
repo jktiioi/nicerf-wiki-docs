@@ -1,5 +1,5 @@
 ---
-title: "MiniF27 产品文档"
+title: "MiniF27"
 description: ""
 seoTitle: ""
 image: ""

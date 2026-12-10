@@ -1,5 +1,5 @@
 ---
-title: "SA728F33 资料预览"
+title: "SA728F33"
 description: ""
 seoTitle: ""
 image: ""

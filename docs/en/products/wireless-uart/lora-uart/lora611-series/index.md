@@ -1,5 +1,5 @@
 ---
-title: "LoRa611II / LoRa611II-DZ / LoRa611Pro (+1)"
+title: "LoRa611 Series"
 description: "English documentation is being prepared."
 ---
 

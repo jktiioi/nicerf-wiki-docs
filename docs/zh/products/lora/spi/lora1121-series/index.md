@@ -1,5 +1,5 @@
 ---
-title: "LoRa1121F33-2G4 资料预览"
+title: "LoRa1121 系列"
 description: ""
 seoTitle: ""
 image: ""

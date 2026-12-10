@@ -1,5 +1,5 @@
 ---
-title: "Network Join"
+title: "LN610 and LG1301-SE Network Join Preparation"
 description: "English documentation is being prepared."
 ---
 

@@ -1,0 +1,30 @@
+---
+title: "STX885"
+description: ""
+seoTitle: ""
+image: ""
+---
+
+- 状态：未审核、未发布；工程审核负责人：NiceRF Team。
+- 计划路径：`products/ask/transmitters/stx885/`。
+- 来源：[STX885 产品页](https://www.nicerf.com/ask-modules/ask-transmitter-module-stx885.html)及[规格书 V1.1](https://www.nicerf.com/pdf/stx885-ask-with-coded-transmitter-module-v1.1.pdf)。
+
+## 型号与参数
+
+| 项目 | STX885 |
+| --- | --- |
+| 工作电压 | 2–3.6 V，典型 3 V |
+| 功率示例 | 第 4 页：3.3 V 典型 15 dBm |
+| 频段资料 | 第 3 页概述提 315 / 433 MHz，但功能及第 4 页参数只列 433 MHz，待核 |
+| 输入 | 第 3–5 页描述 EV1527 编码及按键输入 |
+
+## 引脚与使用范围
+
+规格书第 4–5 页列 1 VCC、2 / 9 GND、3–8 按键输入、10 ANT；编码和按键组合需按原手册及实物核对。
+
+STX885 规格书描述 EV1527 编码功能；SRX885 规格书也提到部分编码方式，但具体版本、配对、频点和输出模式尚未做互通测试，不能据此承诺兼容。
+
+## 待工程核对
+
+- STX885 第 3 页概述提及 315 / 433 MHz，功能栏及第 4 页参数只列 433 MHz；需确认 315 MHz 版本及其参数。
+- 电源峰值、输入电平、编码格式、天线及与接收端的实际互通均需工程核对。

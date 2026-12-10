@@ -1,0 +1,13 @@
+---
+title: "无线产品认证类型与适用市场"
+description: ""
+seoTitle: ""
+image: ""
+---
+
+## 规划范围
+
+- 规划优先级：P2
+- 内容范围：FCC、CE-RED、IC、KC、TELEC、ANATEL
+
+待工程师编写并确认适用型号、参数条件与官方资料来源。

@@ -1,5 +1,5 @@
 ---
-title: "UWB3000 系列资料预览"
+title: "UWB3000 系列"
 description: ""
 seoTitle: ""
 image: ""

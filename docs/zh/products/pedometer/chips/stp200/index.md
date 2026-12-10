@@ -1,5 +1,5 @@
 ---
-title: "STP200 产品文档"
+title: "STP200"
 description: ""
 seoTitle: ""
 image: ""

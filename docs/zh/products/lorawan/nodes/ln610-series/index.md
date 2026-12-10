@@ -1,5 +1,5 @@
 ---
-title: "LN610 / LN610-X1 资料预览"
+title: "LN610 系列"
 description: ""
 seoTitle: ""
 image: ""

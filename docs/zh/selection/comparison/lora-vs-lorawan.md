@@ -1,5 +1,8 @@
 ---
-title: LoRa 与 LoRaWAN 的区别
+title: "LoRa 与 LoRaWAN 的区别"
+description: "比较 LoRa 点对点/私有链路与标准化 LoRaWAN 网络架构的适用条件与选型差异。"
+seoTitle: ""
+image: ""
 ---
 
 :::caution[预览内容]
@@ -16,8 +19,6 @@ LoRa 描述无线物理层调制技术；LoRaWAN 是规定网络通信方式的�
 
 实际频段和发射条件必须符合使用地区的规定，不应将某一频段视为全球通用。
 
-查看 [LoRa 射频模块](/wiki/zh/products/lora/)、[LoRa 数传模块](/wiki/zh/products/wireless-uart/lora-uart/)和 [LoRaWAN 网关与节点](/wiki/zh/products/lorawan/)。
+查看 [LoRa 模块](/wiki/zh/products/lora/)、[LoRa 数传模块](/wiki/zh/products/wireless-uart/lora-uart/)和 [LoRaWAN 网关与节点](/wiki/zh/products/lorawan/)。
 
-需要了解节点如何接入网络服务，可查看[连接 The Things Stack 或 ChirpStack](/wiki/zh/guides/lorawan/ttn-chirpstack-integration/)。
-
-参考：[LoRa Alliance：LoRa 与 LoRaWAN](https://resources.lora-alliance.org/infographic/lora-and-lorawan) · [LoRaWAN 网络说明](https://lora-alliance.org/about-lorawan-old/)。
+需要了解节点如何接入网络服务，可查看[连接 The Things Network 与 ChirpStack](/wiki/zh/guides/lorawan/ttn-chirpstack-integration/)；查看区域频段请参考[各国家和地区频段法规参考](/wiki/zh/selection/frequency-and-certifications/frequency-reference-by-region/)。

@@ -1,5 +1,5 @@
 ---
-title: "LoRa6500II / LoRa6500Pro"
+title: "LoRa6500 Series"
 description: "English documentation is being prepared."
 ---
 

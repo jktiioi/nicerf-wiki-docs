@@ -32,6 +32,6 @@ description: 根据外设时序配置 STM32 SPI，并分层验证一次传输。
 
 ## 相关内容
 
-- [SPI 与 UART 模块怎么选](/wiki/zh/selection/comparison/spi-vs-uart/)
+- [SPI、UART 与无线 SoC 怎么选](/wiki/zh/selection/comparison/spi-uart-vs-soc/)
 - [无法通信、收不到数据](/wiki/zh/troubleshooting/by-symptom/no-communication/)
 - [LoRa SPI 产品资料入口](/wiki/zh/products/lora/spi/)

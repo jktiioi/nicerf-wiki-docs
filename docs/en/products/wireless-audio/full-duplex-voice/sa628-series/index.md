@@ -1,5 +1,5 @@
 ---
-title: "SA628F22 / SA628F22Pro / SA628F30 (+1)"
+title: "SA628 Series"
 description: "English documentation is being prepared."
 ---
 

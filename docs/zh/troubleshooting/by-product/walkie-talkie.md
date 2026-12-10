@@ -14,6 +14,6 @@ title: 对讲机产品故障入口
 | DMR818S-5W | [供电、功率与应用图](/wiki/zh/products/walkie-talkie/dmr/dmr818s-series/) | [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/) |
 | DMR828S | [供电、数字模式与接收指标](/wiki/zh/products/walkie-talkie/dmr/dmr828s/) | [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/) |
 | DMR858M / DMR858S | [分别核对供电与参数](/wiki/zh/products/walkie-talkie/dmr/dmr858-series/) | [供电异常与发射重启](/wiki/zh/troubleshooting/by-symptom/power-restart/) |
-| SA809-RX | [输出、负载和文件版本](/wiki/zh/products/walkie-talkie/sa809-rx/) | [无法通信](/wiki/zh/troubleshooting/by-symptom/no-communication/) |
+| SA809-RX | [输出、负载和文件版本](/wiki/zh/products/walkie-talkie/receiver-control/sa809-rx/) | [无法通信](/wiki/zh/troubleshooting/by-symptom/no-communication/) |
 
 其他型号见[对讲机产品目录](/wiki/zh/products/walkie-talkie/)；全双工无线音频另见[无线音频产品故障入口](/wiki/zh/troubleshooting/by-product/wireless-audio/)。

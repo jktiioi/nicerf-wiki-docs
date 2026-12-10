@@ -1,5 +1,5 @@
 ---
-title: "RF4432 / RF4432F27 / RF4432PRO-433 (+3)"
+title: "RF4432 Series"
 description: "English documentation is being prepared."
 ---
 

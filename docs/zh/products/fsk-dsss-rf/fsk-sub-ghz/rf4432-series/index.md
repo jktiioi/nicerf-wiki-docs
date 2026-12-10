@@ -1,5 +1,5 @@
 ---
-title: "RF4432 系列资料预览"
+title: "RF4432 系列"
 description: ""
 seoTitle: ""
 image: ""

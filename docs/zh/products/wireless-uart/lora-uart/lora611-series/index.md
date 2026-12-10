@@ -1,5 +1,5 @@
 ---
-title: "LoRa611Pro 资料预览"
+title: "LoRa611 系列"
 description: ""
 seoTitle: ""
 image: ""

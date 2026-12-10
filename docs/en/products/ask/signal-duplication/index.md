@@ -1,5 +1,5 @@
 ---
-title: "STX888 SRX888"
+title: "Wireless Signal Duplication: STX888 / SRX888"
 description: "English documentation is being prepared."
 ---
 

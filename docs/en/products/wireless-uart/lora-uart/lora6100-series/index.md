@@ -1,5 +1,5 @@
 ---
-title: "LoRa6100DZ / LoRa6100II-1W / LoRa6100II-2W (+2)"
+title: "LoRa6100 Series"
 description: "English documentation is being prepared."
 ---
 

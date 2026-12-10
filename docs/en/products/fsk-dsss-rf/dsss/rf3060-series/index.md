@@ -1,5 +1,5 @@
 ---
-title: "Mini3060 / RF3060 / RF3060F27"
+title: "RF3060 Series"
 description: "English documentation is being prepared."
 ---
 

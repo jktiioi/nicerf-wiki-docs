@@ -1,5 +1,5 @@
 ---
-title: "RF4463F30 / RF4463PRO / RF4463PRO-150 (+3)"
+title: "RF4463 Series"
 description: "English documentation is being prepared."
 ---
 
