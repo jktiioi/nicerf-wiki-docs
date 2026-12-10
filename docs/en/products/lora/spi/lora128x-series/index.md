@@ -1,5 +1,5 @@
 ---
-title: "LoRa1280-T / LoRa1280/ LoRa1281 / LoRa1280F27 (+5)"
+title: "LoRa1280 / LoRa1281 Series"
 description: "English documentation is being prepared."
 ---
 

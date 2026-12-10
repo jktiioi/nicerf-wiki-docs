@@ -1,5 +1,5 @@
 ---
-title: "GPS03 产品文档"
+title: "GPS03"
 description: ""
 seoTitle: ""
 image: ""

@@ -1,5 +1,5 @@
 ---
-title: "SV610 / SV610PRO"
+title: "SV610 Series"
 description: "English documentation is being prepared."
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "SA828 / SA828Pro 资料预览"
+title: "SA828 系列"
 description: ""
 seoTitle: ""
 image: ""

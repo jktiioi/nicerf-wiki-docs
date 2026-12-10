@@ -1,5 +1,5 @@
 ---
-title: "CC68-C1 / CC68-C1-868/915 / LoRa-CC68 (+5)"
+title: "LoRa-CC68 Series"
 description: "English documentation is being prepared."
 ---
 

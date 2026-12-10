@@ -1,5 +1,5 @@
 ---
-title: "DMR818S-5W / DMR818S-U"
+title: "DMR818S Series"
 description: "English documentation is being prepared."
 ---
 

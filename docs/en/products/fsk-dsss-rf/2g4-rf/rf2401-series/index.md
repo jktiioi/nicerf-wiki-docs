@@ -1,5 +1,5 @@
 ---
-title: "RF2401F20 / RF2401F27 / RF2401PRO"
+title: "RF2401 Series"
 description: "English documentation is being prepared."
 ---
 

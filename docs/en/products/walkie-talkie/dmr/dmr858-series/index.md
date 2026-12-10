@@ -1,5 +1,5 @@
 ---
-title: "DMR858M / DMR858S"
+title: "DMR858S / DMR858M Series"
 description: "English documentation is being prepared."
 ---
 

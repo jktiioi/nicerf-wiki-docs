@@ -1,5 +1,5 @@
 ---
-title: "SA828 / SA828Pro"
+title: "SA828 Series"
 description: "English documentation is being prepared."
 ---
 

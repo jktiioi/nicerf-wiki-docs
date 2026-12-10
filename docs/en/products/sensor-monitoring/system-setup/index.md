@@ -1,5 +1,5 @@
 ---
-title: "System Setup and Configuration"
+title: "System Setup & Configuration"
 description: "English documentation is being prepared."
 ---
 

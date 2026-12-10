@@ -1,5 +1,5 @@
 ---
-title: "SA878 资料预览"
+title: "SA878"
 description: ""
 seoTitle: ""
 image: ""

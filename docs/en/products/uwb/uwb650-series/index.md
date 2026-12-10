@@ -1,5 +1,5 @@
 ---
-title: "UWB650 / UWB650Pro / UWB653Pro"
+title: "UWB650 Series"
 description: "English documentation is being prepared."
 ---
 

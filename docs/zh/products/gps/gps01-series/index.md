@@ -1,5 +1,5 @@
 ---
-title: "GPS01 / GPS01-TD / GPS01-ZK 产品文档"
+title: "GPS01 系列"
 description: ""
 seoTitle: ""
 image: ""

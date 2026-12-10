@@ -1,6 +1,8 @@
 ---
-title: "Product and Solution Comparisons"
+title: "Technology and Solution Comparisons"
 description: "English documentation is being prepared."
+seoTitle: ""
+image: ""
 ---
 
 :::note[English content is being prepared]

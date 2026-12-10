@@ -1,5 +1,5 @@
 ---
-title: "LoRa1262-868 / LoRa1262-915 引脚与硬件连接"
+title: "引脚与硬件连接"
 description: ""
 seoTitle: ""
 image: ""

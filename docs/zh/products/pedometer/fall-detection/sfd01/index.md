@@ -1,5 +1,5 @@
 ---
-title: "SFD01 产品文档"
+title: "SFD01"
 description: ""
 seoTitle: ""
 image: ""

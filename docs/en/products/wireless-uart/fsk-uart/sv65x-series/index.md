@@ -1,5 +1,5 @@
 ---
-title: "SV650 / SV651 / SV652 (+2)"
+title: "SV65x Series"
 description: "English documentation is being prepared."
 ---
 

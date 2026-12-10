@@ -1,5 +1,5 @@
 ---
-title: "LG1301 网关资料预览"
+title: "LG1301 网关系列"
 description: ""
 seoTitle: ""
 image: ""

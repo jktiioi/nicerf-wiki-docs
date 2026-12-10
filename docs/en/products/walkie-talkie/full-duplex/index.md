@@ -1,5 +1,5 @@
 ---
-title: "Full-Duplex Intercom"
+title: "Full-Duplex Intercom Modules"
 description: "English documentation is being prepared."
 ---
 

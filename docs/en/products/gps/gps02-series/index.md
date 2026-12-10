@@ -1,5 +1,5 @@
 ---
-title: "GPS02-TD / GPS02-UBX"
+title: "GPS02 Series"
 description: "English documentation is being prepared."
 ---
 

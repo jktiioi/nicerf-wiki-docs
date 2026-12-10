@@ -1,5 +1,5 @@
 ---
-title: "LG1301-PF / LG1301-SE"
+title: "LG1301 Gateway Series"
 description: "English documentation is being prepared."
 ---
 

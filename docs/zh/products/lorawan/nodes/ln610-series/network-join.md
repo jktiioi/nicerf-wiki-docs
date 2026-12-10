@@ -1,5 +1,5 @@
 ---
-title: "LN610 与 LG1301-SE 入网准备资料预览"
+title: "LN610 与 LG1301-SE 入网准备"
 description: ""
 seoTitle: ""
 image: ""

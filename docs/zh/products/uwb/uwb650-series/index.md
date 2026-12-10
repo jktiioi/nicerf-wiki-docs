@@ -1,5 +1,5 @@
 ---
-title: "UWB650 系列资料预览"
+title: "UWB650 系列"
 description: ""
 seoTitle: ""
 image: ""

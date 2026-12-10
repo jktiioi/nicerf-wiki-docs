@@ -1,5 +1,5 @@
 ---
-title: "SA316 / SA316F30 资料预览"
+title: "SA316 系列"
 description: ""
 seoTitle: ""
 image: ""

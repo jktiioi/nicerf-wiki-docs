@@ -1,5 +1,5 @@
 ---
-title: "Ranging"
+title: "UWB3000F00 Demo Board Ranging"
 description: "English documentation is being prepared."
 ---
 

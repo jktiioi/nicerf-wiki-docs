@@ -1,5 +1,5 @@
 ---
-title: "LN610 / LN610-X1"
+title: "LN610 Series"
 description: "English documentation is being prepared."
 ---
 

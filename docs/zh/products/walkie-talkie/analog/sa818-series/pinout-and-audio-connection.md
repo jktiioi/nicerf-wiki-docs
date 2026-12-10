@@ -1,5 +1,5 @@
 ---
-title: "SA818S 引脚与音频连接"
+title: "引脚与音频连接"
 description: ""
 seoTitle: ""
 image: ""

@@ -1,5 +1,5 @@
 ---
-title: "Mini3120 / RF3120F27"
+title: "RF3120 Series"
 description: "English documentation is being prepared."
 ---
 

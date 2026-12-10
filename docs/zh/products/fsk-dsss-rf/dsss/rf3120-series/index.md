@@ -1,5 +1,5 @@
 ---
-title: "Mini3120 / RF3120F27 产品文档"
+title: "RF3120 系列"
 description: ""
 seoTitle: ""
 image: ""

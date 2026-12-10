@@ -1,5 +1,5 @@
 ---
-title: "UWB3000F00 / UWB3000F00-X1 / UWB3000F27 (+1)"
+title: "UWB3000 Series"
 description: "English documentation is being prepared."
 ---
 

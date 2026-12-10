@@ -1,5 +1,5 @@
 ---
-title: "LoRa2021 / LoRa2021F33-2G4"
+title: "LoRa2021 Series"
 description: "English documentation is being prepared."
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "SPC02 产品文档"
+title: "SPC02"
 description: ""
 seoTitle: ""
 image: ""

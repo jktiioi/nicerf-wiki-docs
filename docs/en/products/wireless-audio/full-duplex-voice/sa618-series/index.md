@@ -1,5 +1,5 @@
 ---
-title: "SA618F22 / SA618F22-C1 / SA618F30 (+2)"
+title: "SA618 Series"
 description: "English documentation is being prepared."
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "STX888 SRX888 产品文档"
+title: "无线信号复制模块：STX888 / SRX888"
 description: ""
 seoTitle: ""
 image: ""

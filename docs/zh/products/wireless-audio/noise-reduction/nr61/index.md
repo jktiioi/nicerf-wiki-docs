@@ -1,5 +1,5 @@
 ---
-title: "NR61 资料预览"
+title: "NR61"
 description: ""
 seoTitle: ""
 image: ""

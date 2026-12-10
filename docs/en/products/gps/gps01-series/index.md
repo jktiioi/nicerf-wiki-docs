@@ -1,5 +1,5 @@
 ---
-title: "GPS01 / GPS01-TD / GPS01-ZK"
+title: "GPS01 Series"
 description: "English documentation is being prepared."
 ---
 

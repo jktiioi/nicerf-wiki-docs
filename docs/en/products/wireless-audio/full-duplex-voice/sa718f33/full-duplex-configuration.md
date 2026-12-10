@@ -1,5 +1,5 @@
 ---
-title: "Full Duplex Configuration"
+title: "Full-Duplex Configuration"
 description: "English documentation is being prepared."
 ---
 

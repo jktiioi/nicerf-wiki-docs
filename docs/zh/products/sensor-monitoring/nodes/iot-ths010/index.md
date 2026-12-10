@@ -1,5 +1,5 @@
 ---
-title: "IOT-THS010 产品文档"
+title: "IOT-THS010"
 description: ""
 seoTitle: ""
 image: ""

@@ -1,5 +1,5 @@
 ---
-title: "IOT-N010 资料预览"
+title: "IOT-N010"
 description: ""
 seoTitle: ""
 image: ""

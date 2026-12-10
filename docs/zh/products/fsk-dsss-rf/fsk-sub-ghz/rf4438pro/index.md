@@ -1,5 +1,5 @@
 ---
-title: "RF4438PRO 产品文档"
+title: "RF4438PRO"
 description: ""
 seoTitle: ""
 image: ""

@@ -1,5 +1,5 @@
 ---
-title: "GPS02-TD / GPS02-UBX 产品文档"
+title: "GPS02 系列"
 description: ""
 seoTitle: ""
 image: ""

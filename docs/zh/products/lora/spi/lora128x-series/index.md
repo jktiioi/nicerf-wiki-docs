@@ -1,5 +1,5 @@
 ---
-title: "LoRa128X-C1 资料预览"
+title: "LoRa1280 / LoRa1281 系列"
 description: ""
 seoTitle: ""
 image: ""

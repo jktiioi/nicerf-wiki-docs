@@ -1,5 +1,5 @@
 ---
-title: "LoRaStar Series (model to confirm)"
+title: "LoRaStar Series"
 description: "English documentation is being prepared."
 ---
 

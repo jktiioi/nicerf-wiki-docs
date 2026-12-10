@@ -1,6 +1,8 @@
 ---
-title: "Selection"
+title: "Selection Guide"
 description: "English documentation is being prepared."
+seoTitle: ""
+image: ""
 ---
 
 :::note[English content is being prepared]

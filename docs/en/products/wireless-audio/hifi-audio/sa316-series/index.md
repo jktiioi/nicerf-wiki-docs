@@ -1,5 +1,5 @@
 ---
-title: "SA316 / SA316F30"
+title: "SA316 Series"
 description: "English documentation is being prepared."
 ---
 

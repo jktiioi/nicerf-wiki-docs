@@ -1,5 +1,5 @@
 ---
-title: "STP101M 产品文档"
+title: "STP101M"
 description: ""
 seoTitle: ""
 image: ""

@@ -1,5 +1,5 @@
 ---
-title: "SV610 / SV610PRO 资料预览"
+title: "SV610 系列"
 description: ""
 seoTitle: ""
 image: ""

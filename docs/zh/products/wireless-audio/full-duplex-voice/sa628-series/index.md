@@ -1,5 +1,5 @@
 ---
-title: "SA628 系列资料预览"
+title: "SA628 系列"
 description: ""
 seoTitle: ""
 image: ""

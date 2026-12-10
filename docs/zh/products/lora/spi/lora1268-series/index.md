@@ -1,5 +1,5 @@
 ---
-title: "LoRa1268 系列资料预览"
+title: "LoRa1268 系列"
 description: ""
 seoTitle: ""
 image: ""
