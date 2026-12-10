@@ -15,7 +15,7 @@ image: ""
     
 -   [产品选型与比较](/wiki/zh/selection/product-selection/)：按产品线对比 NiceRF 各系列模块的核心参数、接口形态、功率等级与适用场景。产品参数以官方产品资料为准。
     
--   [频段与认证](/wiki/zh/selection/frequency-and-certifications/)：查询各国家和地区的无线频段法规、NiceRF 已认证模块及模块认证与整机认证的适用范围。a
+-   [频段与认证](/wiki/zh/selection/frequency-and-certifications/)：查询各国家和地区的无线频段法规、NiceRF 已认证模块及模块认证与整机认证的适用范围。
     
 
 ## 天线与配套选型（关联入口）
