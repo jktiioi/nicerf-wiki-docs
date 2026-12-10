@@ -1,8 +1,8 @@
 # NiceRF 公开文档审核人配置（CODEOWNERS）
 # 由 NiceRF 知识库管理后台自动同步维护，名单内管理员均可审批合并外部 PR。
 
-* @nicerf1234
-/docs/zh/ @nicerf1234
-/docs/en/ @nicerf1234
-/media/ @nicerf1234
-/.github/ @nicerf1234
+* @nicerf1234 @jktiioi
+/docs/zh/ @nicerf1234 @jktiioi
+/docs/en/ @nicerf1234 @jktiioi
+/media/ @nicerf1234 @jktiioi
+/.github/ @nicerf1234 @jktiioi
